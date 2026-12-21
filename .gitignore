@@ -1,0 +1,6 @@
+# Blender の自動バックアップ
+*.blend1
+*.blend2
+
+# macOS
+.DS_Store
